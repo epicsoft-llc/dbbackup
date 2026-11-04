@@ -106,7 +106,7 @@ No password is passed on the command line, where it would be readable for every 
 
 A trailing newline in the file is stripped. Setting a variable and its `_FILE` counterpart at the same time is an error, as is a missing, unreadable or empty file. In cron mode the file is read again on every scheduled run.
 
-The backup itself is the database in plain text and it stays on the volume after the container is gone, so it is not created world readable either. Everything a run writes gets mode `0640` for files and `0750` for directories, adjustable with [`BACKUP_UMASK`](#environment-variables). Encrypt the backup with `COMPRESS_ENCRYPTION_PASSWORD` if the file mode alone is not enough for where it is stored.
+The backup itself is the database in plain text and it stays on the volume after the container is gone, so it is not created world readable either. Everything a run writes gets mode `0640` for files and `0750` for directories, adjustable with [`BACKUP_UMASK`](https://gitlab.com/epicsoft-networks/dbbackup#environment-variables). Encrypt the backup with `COMPRESS_ENCRYPTION_PASSWORD` if the file mode alone is not enough for where it is stored.
 
 ## Retention
 
@@ -180,7 +180,7 @@ versions are listed in the [changelog](https://gitlab.com/epicsoft-networks/dbba
 
 | Tag | Content |
 |---|---|
-| `2.0.2` | exactly this build - **use this in production** |
+| `2.0.3` | exactly this build - **use this in production** |
 | `2.0` | latest patch of `2.0` - safe to follow, no behaviour changes |
 | `2` | latest minor of `2` - new features, no breaking changes |
 | `latest` | the `main` branch, rebuilt weekly on `alpine:latest` - **can change the major version without warning** |
@@ -189,8 +189,8 @@ versions are listed in the [changelog](https://gitlab.com/epicsoft-networks/dbba
 > With a backup image, a silently changed behaviour is not noticed when it
 > happens but when the backup is needed. Pin `X.Y.Z` or `X.Y`.
 
-`2.0.2` contains the MariaDB client `11.8.8`, the PostgreSQL clients `17.11` and `18.6`, SQLite `3.53.4`, AWS CLI
-`2.34.63`, 7-Zip `26.01`, OpenSSL `3.5.9` and Alpine `3.24.2`. A release tag is built once and keeps these versions.
+`2.0.3` contains the MariaDB client `11.8.9`, the PostgreSQL clients `17.11` and `18.6`, SQLite `3.53.4`, AWS CLI
+`2.34.63`, 7-Zip `26.01`, OpenSSL `3.5.9` and Alpine `3.24.3`. A release tag is built once and keeps these versions.
 
 ## Environment variables
 
