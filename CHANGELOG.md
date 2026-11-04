@@ -20,6 +20,35 @@ from the entry below. Each release entry names the contained versions.
 
 ---
 
+## [2.0.3] - 2026-11-03
+
+The MariaDB client `11.8.9` and the Alpine packages since 2.0.2 with their
+security fixes. Nothing changes in behaviour.
+
+### Contents
+
+- MariaDB client `11.8.9`, PostgreSQL clients `17.11` and `18.6`, SQLite
+`3.53.4`, AWS CLI `2.34.63`, 7-Zip `26.01`, OpenSSL `3.5.9`, Alpine `3.24.3`
+
+### Security
+
+- MariaDB client `11.8.9` - Alpine lists six CVEs for this MariaDB release
+(CVE-2026-47023, CVE-2026-60184, CVE-2026-60331, CVE-2026-60585,
+CVE-2026-60747, CVE-2026-61081)
+- curl `8.23.0` with 24 fixes, among them CVE-2026-92392, rated High by curl
+- musl `1.2.6-r3` (CVE-2026-107891), expat `2.10.0` (CVE-2026-113351,
+CVE-2026-115506, CVE-2026-117610, CVE-2026-118370), brotli `1.2.1`
+(CVE-2026-111497)
+- Python `3.14.10`, c-ares `1.34.9`, ca-certificates `20261020` and Alpine
+`3.24.3`
+
+### Fixed
+
+- The README links to `BACKUP_UMASK` with the full address, so the link works
+on Docker Hub as well
+
+---
+
 ## [2.0.2] - 2026-10-18
 
 OpenSSL `3.5.9` with its security fixes. Nothing changes in behaviour.
