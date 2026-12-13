@@ -20,6 +20,25 @@ from the entry below. Each release entry names the contained versions.
 
 ---
 
+## [2.0.4] - 2026-12-13
+
+The clients and the Alpine packages since 2.0.3 with their security fixes, now
+on Alpine `3.25`. Nothing changes in behaviour.
+
+### Contents
+
+- MariaDB client `11.8.10`, PostgreSQL clients `17.12` and `18.7`, SQLite
+`3.54.1`, AWS CLI `2.40.2`, 7-Zip `26.06`, OpenSSL `3.5.10`, Alpine `3.25.0`
+
+### Security
+
+- MariaDB client `11.8.10` and PostgreSQL clients `17.12` and `18.7`, the current
+patch releases of their lines
+- OpenSSL `3.5.10`, expat `2.11.0`, zlib `1.4`, SQLite `3.54.1`, Python `3.14.11`
+and BusyBox from Alpine `3.25.0` (was `3.24.3`)
+
+---
+
 ## [2.0.3] - 2026-11-03
 
 The MariaDB client `11.8.9` and the Alpine packages since 2.0.2 with their
