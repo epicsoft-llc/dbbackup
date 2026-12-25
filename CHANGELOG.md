@@ -20,6 +20,26 @@ from the entry below. Each release entry names the contained versions.
 
 ---
 
+## [2.0.5] - 2026-12-25
+
+The Alpine packages since 2.0.4 with their security fixes. Nothing changes in
+behaviour.
+
+### Contents
+
+- MariaDB client `11.8.10`, PostgreSQL clients `17.12` and `18.7`, SQLite
+`3.54.1`, AWS CLI `2.40.2`, 7-Zip `26.06`, OpenSSL `3.5.10`, Alpine `3.25.1`
+
+### Security
+
+- curl `8.24.0`, a security release that fixes 12 CVEs in Alpine's package
+- SQLite `3.54.1-r1`: CVE-2026-119586, command injection through the output of
+`.recover`
+- BusyBox `1.38.0-r13`: CVE-2026-38753, CVE-2025-60876, CVE-2026-124747 and
+CVE-2026-38755
+
+---
+
 ## [2.0.4] - 2026-12-13
 
 The clients and the Alpine packages since 2.0.3 with their security fixes, now
