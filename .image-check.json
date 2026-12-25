@@ -1,0 +1,5 @@
+{
+  "ignore": [
+    { "id": "CVE-2019-3466", "reason": "the postgresql-common of Debian, the Alpine package only shares the name", "until": "2027-12-31" }
+  ]
+}
