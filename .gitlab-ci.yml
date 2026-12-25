@@ -1,6 +1,13 @@
 stages:
   - build
   - release
+  - check
+
+#### Warns about updates and known vulnerabilities in the published images: DEP:image and SEC:image
+include:
+  - project: epicsoft-networks/ci
+    ref: main
+    file: templates/image-check.yml
 
 variables:
   DOCKER_REGISTRY: "epicsoft/dbbackup"

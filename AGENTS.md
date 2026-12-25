@@ -295,6 +295,7 @@ Versioning; the rules are at the top of `CHANGELOG.md`.
 | `release` | tag `X.Y.Z` | fails unless `CHANGELOG.md` has `## [X.Y.Z] - <date>`; same build, pushes `X.Y.Z`, `X.Y`, `X` and `latest` to both registries |
 | `uploadReadme` | branch `main` | README as Docker Hub description, at most 25,000 bytes |
 | `github-release` | tag `X.Y.Z`, after `release` | waits for the tag on GitHub, creates the release from the `CHANGELOG.md` entry |
+| `DEP:image`, `SEC:image` | default branch | warn about updates and known vulnerabilities in the published images, see [image-check](https://gitlab.com/epicsoft-networks/ci/-/blob/main/image-check/README.md) |
 
 The test runs **before** the push, so a broken image never reaches a registry: the database clients have to start, and
 one real SQLite backup is packed and encrypted with 7-Zip and the archive tested with its password. A multi-platform
