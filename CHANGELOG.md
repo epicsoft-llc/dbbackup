@@ -20,6 +20,24 @@ from the entry below. Each release entry names the contained versions.
 
 ---
 
+## [2.0.6] - 2027-01-01
+
+The Alpine packages since 2.0.5 with their security fixes. Nothing changes in
+behaviour.
+
+### Contents
+
+- MariaDB client `11.8.10`, PostgreSQL clients `17.12` and `18.7`, SQLite
+  `3.54.1`, AWS CLI `2.40.2`, 7-Zip `26.06`, OpenSSL `3.5.10`, Alpine `3.25.1`
+
+### Security
+
+- musl `1.2.6-r9`: OVE-20261229-0001 and the rest of the fix for
+  CVE-2026-107891
+- SQLite `3.54.1-r2`: CVE-2026-154739 and CVE-2026-154740
+
+---
+
 ## [2.0.5] - 2026-12-25
 
 The Alpine packages since 2.0.4 with their security fixes. Nothing changes in
